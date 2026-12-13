@@ -1,0 +1,13 @@
+package com.ecom.AiMicroservice.dao;
+
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+@Data
+@AllArgsConstructor
+@NoArgsConstructor
+public class ChatResponseDAO {
+
+    private String response;
+}
